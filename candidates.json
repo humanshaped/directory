@@ -9,7 +9,7 @@
       "declaration": null,
       "declaration_status": null,
       "principles_version": null,
-      "last_pushed": "2026-11-04T21:06:57Z"
+      "last_pushed": "2026-11-23T19:37:41Z"
     },
     {
       "repository": "https://github.com/amireness/minerva-parent-hub",
@@ -20,7 +20,18 @@
       "declaration": null,
       "declaration_status": null,
       "principles_version": null,
-      "last_pushed": "2026-11-11T21:03:25Z"
+      "last_pushed": "2026-11-25T22:02:30Z"
+    },
+    {
+      "repository": "https://github.com/lilaibikesha/Sourced",
+      "name": "Sourced",
+      "description": "",
+      "website": "",
+      "made_from_template": "bhwilkoff/UniversalAppTemplate",
+      "declaration": null,
+      "declaration_status": null,
+      "principles_version": null,
+      "last_pushed": "2026-11-23T05:21:02Z"
     }
   ]
 }
